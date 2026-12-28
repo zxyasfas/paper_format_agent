@@ -43,7 +43,7 @@ Issues = "https://github.com/zxyasfas/paper_format_agent/issues"
 
 [project.optional-dependencies]
 # The MCP server exposes the formatter as MCP tools. The MCP SDK needs Python >= 3.10.
-mcp = ["mcp>=1.2.0"]
+mcp = ["mcp>=1.2.0,<2"]
 # The langgraph-based agent workflow used by some advanced flows.
 agent = ["langgraph>=0.2.0"]
 
